@@ -24,7 +24,7 @@ This symlinks each skill into `~/.claude/skills` and `~/.agents/skills`. Running
 - **Add a skill:** create `skills/<name>/SKILL.md`, then run `./scripts/link.sh`.
 - **Remove a skill:** delete its folder, then run `./scripts/link.sh --prune`.
 
-For the desktop apps, also bump `version` in both `.claude-plugin/plugin.json` and `.github/plugin/plugin.json`, then push.
+For the desktop apps, also run `./scripts/bump.sh [major|minor|patch]` (patch by default), then push. It bumps `version` in both `.claude-plugin/plugin.json` and `.github/plugin/plugin.json`.
 
 ## Claude desktop app
 
@@ -34,7 +34,7 @@ The desktop app doesn't read local files. Instead, this repo is a plugin marketp
 2. In the desktop app, add a plugin marketplace from GitHub: `Jason-Wang1245/skills`.
 3. Install the `jstack` plugin.
 
-To ship changes: bump `version` in `.claude-plugin/plugin.json` (and `.github/plugin/plugin.json`), push, then update the marketplace in the app.
+To ship changes: run `./scripts/bump.sh`, push, then update the marketplace in the app.
 
 Skills installed as a plugin get a namespace prefix (for example `jstack:ask`).
 
