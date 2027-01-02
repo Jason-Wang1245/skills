@@ -7,6 +7,7 @@ The master copy of my agent skills. Each skill is a folder under `skills/` with 
 | Claude Code | `~/.claude/skills` (symlinks) |
 | Codex | `~/.agents/skills` (symlinks) |
 | Copilot CLI / VS Code agent mode | `~/.claude/skills`, `~/.agents/skills` (symlinks) |
+| Antigravity | `~/.gemini/config/skills` (symlinks) |
 | Claude desktop app | this repo as a plugin marketplace, installed from GitHub |
 | GitHub Copilot app | this repo as a plugin marketplace, installed from GitHub |
 
@@ -16,7 +17,7 @@ The master copy of my agent skills. Each skill is a folder under `skills/` with 
 ./scripts/link.sh
 ```
 
-This symlinks each skill into `~/.claude/skills` and `~/.agents/skills`. Running it again is safe, and it never overwrites a real folder that has the same name.
+This symlinks each skill into `~/.claude/skills`, `~/.agents/skills`, and `~/.gemini/config/skills`. Running it again is safe, and it never overwrites a real folder that has the same name.
 
 ## Day to day
 

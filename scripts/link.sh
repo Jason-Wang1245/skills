@@ -8,9 +8,10 @@ set -euo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 SRC="$REPO/skills"
 
-# ~/.claude/skills -> Claude Code (Copilot CLI and VS Code also read it)
-# ~/.agents/skills -> Codex, Copilot CLI, VS Code
-TARGETS=("$HOME/.claude/skills" "$HOME/.agents/skills")
+# ~/.claude/skills        -> Claude Code (Copilot CLI and VS Code also read it)
+# ~/.agents/skills        -> Codex, Copilot CLI, VS Code
+# ~/.gemini/config/skills -> Antigravity
+TARGETS=("$HOME/.claude/skills" "$HOME/.agents/skills" "$HOME/.gemini/config/skills")
 
 PRUNE=0
 [[ "${1:-}" == "--prune" ]] && PRUNE=1
